@@ -4330,6 +4330,21 @@
  ],
  "corridas": [
   {
+   "fecha": "2026-12-13T04:01:37",
+   "revisados": 0,
+   "nuevos": 0,
+   "evaluados": 0,
+   "fuentes": 3,
+   "pendientes": 0,
+   "errores": [
+    "Ninguna busqueda de Portalinmobiliario devolvio resultados. Si en el log aparece 'pagina sin titulo', el sitio esta bloqueando al robot y no hay nada que arreglar en los slugs: hay que esperar o cambiar de fuente. Los avisos que llegan por correo no dependen de esto y siguen entrando.",
+    "No se encontro ningun correo dirigido a quinonesnacho27+parcelas@gmail.com en los ultimos 3 dias. Se revisaron estos buzones: [Gmail]/Todos, Parcelas, INBOX."
+   ],
+   "uf_valor": 41533.99,
+   "uf_estimada": false,
+   "duracion_s": 36.5
+  },
+  {
    "fecha": "2026-12-12T05:24:05",
    "revisados": 0,
    "nuevos": 0,
@@ -5678,21 +5693,7 @@
    "uf_valor": 40918.25,
    "uf_estimada": false,
    "duracion_s": 77.6
-  },
-  {
-   "fecha": "2026-09-12T15:12:31",
-   "revisados": 399,
-   "nuevos": 1,
-   "evaluados": 1,
-   "fuentes": 3,
-   "pendientes": 0,
-   "errores": [
-    "No se encontro ningun correo dirigido a quinonesnacho27+parcelas@gmail.com en los ultimos 3 dias. Se revisaron estos buzones: [Gmail]/Todos, Parcelas, INBOX."
-   ],
-   "uf_valor": 40910.1,
-   "uf_estimada": false,
-   "duracion_s": 50.8
   }
  ],
- "actualizado": "2026-12-12T05:24:36"
+ "actualizado": "2026-12-13T04:02:14"
 }
