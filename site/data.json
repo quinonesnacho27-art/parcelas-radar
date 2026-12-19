@@ -1799,6 +1799,71 @@
    "veces_visto": 1
   },
   {
+   "ubicacion_comuna": "Quemchi",
+   "zona": "Isla de Chiloe",
+   "superficie": "dato faltante - pedir al vendedor",
+   "precio_clp": 3965000,
+   "precio_texto": "US$ 3.965.000",
+   "forma_pago": "dato faltante - pedir al vendedor",
+   "cumple_contado": null,
+   "estado_rol": "dato faltante - pedir al vendedor",
+   "agua": "dato faltante - pedir al vendedor",
+   "agua_ok": null,
+   "luz": "dato faltante - pedir al vendedor",
+   "luz_ok": null,
+   "fecha_publicacion": "2026-12-19",
+   "fuente": "Portalinmobiliario",
+   "url": "https://portalinmobiliario.com/MLC-4800482382-fundo-el-toro-y-aguas-buenas-propiedad-ganadera-en-chiloe-_JM",
+   "titulo": "Fundo El Toro Y Aguas Buenas| Propiedad Ganadera En Chiloé",
+   "id": "8d001455088cc79d",
+   "_error": null,
+   "_motor": "reglas",
+   "prioridad": {
+    "indice": 45,
+    "cumple_tres": false,
+    "respondidos": 1,
+    "precio": {
+     "puntos": 40,
+     "nivel": "ok",
+     "explicacion": "$3.965.000 esta dentro del objetivo de $10.000.000"
+    },
+    "rol": {
+     "puntos": 3,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: hay que pedirlo al vendedor"
+    },
+    "agua": {
+     "puntos": 2,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: es el criterio excluyente, hay que preguntarlo"
+    },
+    "localidad": {
+     "nivel": 1,
+     "explicacion": "Costa oriental, mas aislada y con menos servicios"
+    }
+   },
+   "riesgos": [
+    "PRECIO ANOMALO: esta 68% bajo la mediana de la zona y el aviso no explica por que. Las causas habituales son terreno sin acceso vehicular, sin factibilidad de agua, anegadizo, o subdivision no regularizada. Averigua cual es antes de entusiasmarte con el precio."
+   ],
+   "datos_faltantes": [
+    "Cual es el precio al contado y que descuento hay respecto del credito directo",
+    "Numero de rol de una parcela concreta, para verificarlo en el SII",
+    "Factibilidad de agua: hay pozo construido con prueba de caudal, o derecho de aprovechamiento inscrito en la DGA",
+    "Factibilidad electrica: hay poste en el deslinde o hay que costear la extension",
+    "Superficie exacta de la parcela",
+    "Copia del plano de subdivision aprobado y del certificado del SAG",
+    "Nombre y RUT del vendedor, para el estudio de titulos",
+    "Estado del camino de acceso en invierno y si es publico o servidumbre"
+   ],
+   "justificacion_puntaje": "El aviso solo responde el precio; el resto hay que preguntarlo. El precio esta dentro del objetivo de $10.000.000. El agua es el criterio excluyente y el aviso no dice nada: sin esa respuesta no avanza. Esta un 68% bajo la mediana de Isla de Chiloe.",
+   "veredicto": "Cumple con reservas",
+   "puntaje": 2,
+   "comparacion_zona": "Mediana de Isla de Chiloe: $12.500.000 sobre 38 aviso(s) con precio.",
+   "primera_vez": "2026-12-19T16:42:33",
+   "visto_ultima_vez": "2026-12-19T16:42:33",
+   "veces_visto": 1
+  },
+  {
    "superficie": "5.000 m2",
    "precio_clp": 6900000,
    "precio_texto": "Desde $6.900.000 pagando al contado",
@@ -2114,6 +2179,319 @@
    "comparacion_zona": "Mediana de Isla de Chiloe: $12.150.000 sobre 23 aviso(s) con precio.",
    "primera_vez": "2026-08-07T13:09:02",
    "visto_ultima_vez": "2026-08-07T13:09:02",
+   "veces_visto": 1
+  },
+  {
+   "ubicacion_comuna": "Ancud",
+   "zona": "Isla de Chiloe",
+   "superficie": "5.000 m2",
+   "precio_clp": 12000000,
+   "precio_texto": "$ 12.000.000",
+   "forma_pago": "dato faltante - pedir al vendedor",
+   "cumple_contado": null,
+   "estado_rol": "dato faltante - pedir al vendedor",
+   "agua": "dato faltante - pedir al vendedor",
+   "agua_ok": null,
+   "luz": "dato faltante - pedir al vendedor",
+   "luz_ok": null,
+   "fecha_publicacion": "2026-12-19",
+   "fuente": "Portalinmobiliario",
+   "url": "https://portalinmobiliario.com/MLC-3964949152-parcelas-planas-de-5000-m2-a-25-minutos-de-ancud-_JM",
+   "titulo": "Parcelas Planas De 5.000 M2 A 25 Minutos De Ancud",
+   "id": "998726b64296610a",
+   "_error": null,
+   "_motor": "reglas",
+   "prioridad": {
+    "indice": 35,
+    "cumple_tres": false,
+    "respondidos": 1,
+    "precio": {
+     "puntos": 30,
+     "nivel": "limite",
+     "explicacion": "$12.000.000 esta sobre el objetivo pero bajo el techo tolerable"
+    },
+    "rol": {
+     "puntos": 3,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: hay que pedirlo al vendedor"
+    },
+    "agua": {
+     "puntos": 2,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: es el criterio excluyente, hay que preguntarlo"
+    },
+    "localidad": {
+     "nivel": 3,
+     "explicacion": "Capital provincial, acceso directo por la ruta 5 y el canal de Chacao"
+    }
+   },
+   "riesgos": [],
+   "datos_faltantes": [
+    "Cual es el precio al contado y que descuento hay respecto del credito directo",
+    "Numero de rol de una parcela concreta, para verificarlo en el SII",
+    "Factibilidad de agua: hay pozo construido con prueba de caudal, o derecho de aprovechamiento inscrito en la DGA",
+    "Factibilidad electrica: hay poste en el deslinde o hay que costear la extension",
+    "Copia del plano de subdivision aprobado y del certificado del SAG",
+    "Nombre y RUT del vendedor, para el estudio de titulos",
+    "Estado del camino de acceso en invierno y si es publico o servidumbre"
+   ],
+   "justificacion_puntaje": "El aviso solo responde el precio; el resto hay que preguntarlo. El precio esta sobre el objetivo pero bajo el techo de $14.000.000. El agua es el criterio excluyente y el aviso no dice nada: sin esa respuesta no avanza.",
+   "veredicto": "Cumple con reservas",
+   "puntaje": 2,
+   "comparacion_zona": "Mediana de Isla de Chiloe: $12.500.000 sobre 38 aviso(s) con precio.",
+   "primera_vez": "2026-12-19T16:42:33",
+   "visto_ultima_vez": "2026-12-19T16:42:33",
+   "veces_visto": 1
+  },
+  {
+   "ubicacion_comuna": "Ancud",
+   "zona": "Isla de Chiloe",
+   "superficie": "dato faltante - pedir al vendedor",
+   "precio_clp": 12000000,
+   "precio_texto": "$ 12.000.000",
+   "forma_pago": "dato faltante - pedir al vendedor",
+   "cumple_contado": null,
+   "estado_rol": "dato faltante - pedir al vendedor",
+   "agua": "dato faltante - pedir al vendedor",
+   "agua_ok": null,
+   "luz": "dato faltante - pedir al vendedor",
+   "luz_ok": null,
+   "fecha_publicacion": "2026-12-19",
+   "fuente": "Portalinmobiliario",
+   "url": "https://portalinmobiliario.com/MLC-2454705061-exclusivo-unico-oportunidad-132223-_JM",
+   "titulo": "Exclusivo // Unico // Oportunidad (132223)",
+   "id": "862177be8d575590",
+   "_error": null,
+   "_motor": "reglas",
+   "prioridad": {
+    "indice": 35,
+    "cumple_tres": false,
+    "respondidos": 1,
+    "precio": {
+     "puntos": 30,
+     "nivel": "limite",
+     "explicacion": "$12.000.000 esta sobre el objetivo pero bajo el techo tolerable"
+    },
+    "rol": {
+     "puntos": 3,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: hay que pedirlo al vendedor"
+    },
+    "agua": {
+     "puntos": 2,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: es el criterio excluyente, hay que preguntarlo"
+    },
+    "localidad": {
+     "nivel": 3,
+     "explicacion": "Capital provincial, acceso directo por la ruta 5 y el canal de Chacao"
+    }
+   },
+   "riesgos": [],
+   "datos_faltantes": [
+    "Cual es el precio al contado y que descuento hay respecto del credito directo",
+    "Numero de rol de una parcela concreta, para verificarlo en el SII",
+    "Factibilidad de agua: hay pozo construido con prueba de caudal, o derecho de aprovechamiento inscrito en la DGA",
+    "Factibilidad electrica: hay poste en el deslinde o hay que costear la extension",
+    "Superficie exacta de la parcela",
+    "Copia del plano de subdivision aprobado y del certificado del SAG",
+    "Nombre y RUT del vendedor, para el estudio de titulos",
+    "Estado del camino de acceso en invierno y si es publico o servidumbre"
+   ],
+   "justificacion_puntaje": "El aviso solo responde el precio; el resto hay que preguntarlo. El precio esta sobre el objetivo pero bajo el techo de $14.000.000. El agua es el criterio excluyente y el aviso no dice nada: sin esa respuesta no avanza.",
+   "veredicto": "Cumple con reservas",
+   "puntaje": 2,
+   "comparacion_zona": "Mediana de Isla de Chiloe: $12.500.000 sobre 38 aviso(s) con precio.",
+   "primera_vez": "2026-12-19T16:42:33",
+   "visto_ultima_vez": "2026-12-19T16:42:33",
+   "veces_visto": 1
+  },
+  {
+   "ubicacion_comuna": "Ancud",
+   "zona": "Isla de Chiloe",
+   "superficie": "dato faltante - pedir al vendedor",
+   "precio_clp": 13000000,
+   "precio_texto": "$ 13.000.000",
+   "forma_pago": "dato faltante - pedir al vendedor",
+   "cumple_contado": null,
+   "estado_rol": "dato faltante - pedir al vendedor",
+   "agua": "dato faltante - pedir al vendedor",
+   "agua_ok": null,
+   "luz": "dato faltante - pedir al vendedor",
+   "luz_ok": null,
+   "fecha_publicacion": "2026-12-19",
+   "fuente": "Portalinmobiliario",
+   "url": "https://portalinmobiliario.com/MLC-3939115040-parcela-en-sector-belben-frente-a-degan-ancud-_JM",
+   "titulo": "Parcela En Sector Belben Frente A Degan Ancud",
+   "id": "b754db0648e32d09",
+   "_error": null,
+   "_motor": "reglas",
+   "prioridad": {
+    "indice": 30,
+    "cumple_tres": false,
+    "respondidos": 1,
+    "precio": {
+     "puntos": 25,
+     "nivel": "limite",
+     "explicacion": "$13.000.000 esta sobre el objetivo pero bajo el techo tolerable"
+    },
+    "rol": {
+     "puntos": 3,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: hay que pedirlo al vendedor"
+    },
+    "agua": {
+     "puntos": 2,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: es el criterio excluyente, hay que preguntarlo"
+    },
+    "localidad": {
+     "nivel": 3,
+     "explicacion": "Capital provincial, acceso directo por la ruta 5 y el canal de Chacao"
+    }
+   },
+   "riesgos": [],
+   "datos_faltantes": [
+    "Cual es el precio al contado y que descuento hay respecto del credito directo",
+    "Numero de rol de una parcela concreta, para verificarlo en el SII",
+    "Factibilidad de agua: hay pozo construido con prueba de caudal, o derecho de aprovechamiento inscrito en la DGA",
+    "Factibilidad electrica: hay poste en el deslinde o hay que costear la extension",
+    "Superficie exacta de la parcela",
+    "Copia del plano de subdivision aprobado y del certificado del SAG",
+    "Nombre y RUT del vendedor, para el estudio de titulos",
+    "Estado del camino de acceso en invierno y si es publico o servidumbre"
+   ],
+   "justificacion_puntaje": "El aviso solo responde el precio; el resto hay que preguntarlo. El precio esta sobre el objetivo pero bajo el techo de $14.000.000. El agua es el criterio excluyente y el aviso no dice nada: sin esa respuesta no avanza.",
+   "veredicto": "No cumple",
+   "puntaje": 1,
+   "comparacion_zona": "Mediana de Isla de Chiloe: $12.500.000 sobre 38 aviso(s) con precio.",
+   "primera_vez": "2026-12-19T16:42:33",
+   "visto_ultima_vez": "2026-12-19T16:42:33",
+   "veces_visto": 1
+  },
+  {
+   "ubicacion_comuna": "Ancud",
+   "zona": "Isla de Chiloe",
+   "superficie": "dato faltante - pedir al vendedor",
+   "precio_clp": 13900000,
+   "precio_texto": "$ 13.900.000",
+   "forma_pago": "dato faltante - pedir al vendedor",
+   "cumple_contado": null,
+   "estado_rol": "dato faltante - pedir al vendedor",
+   "agua": "dato faltante - pedir al vendedor",
+   "agua_ok": null,
+   "luz": "dato faltante - pedir al vendedor",
+   "luz_ok": null,
+   "fecha_publicacion": "2026-12-19",
+   "fuente": "Portalinmobiliario",
+   "url": "https://portalinmobiliario.com/MLC-4748187590-invierte-en-parcelas-en-ancud-chiloe-188805-_JM",
+   "titulo": "Invierte En Parcelas En Ancud Chiloé (188805)",
+   "id": "0e9ad3a0ed20523d",
+   "_error": null,
+   "_motor": "reglas",
+   "prioridad": {
+    "indice": 25,
+    "cumple_tres": false,
+    "respondidos": 1,
+    "precio": {
+     "puntos": 20,
+     "nivel": "limite",
+     "explicacion": "$13.900.000 esta sobre el objetivo pero bajo el techo tolerable"
+    },
+    "rol": {
+     "puntos": 3,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: hay que pedirlo al vendedor"
+    },
+    "agua": {
+     "puntos": 2,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: es el criterio excluyente, hay que preguntarlo"
+    },
+    "localidad": {
+     "nivel": 3,
+     "explicacion": "Capital provincial, acceso directo por la ruta 5 y el canal de Chacao"
+    }
+   },
+   "riesgos": [],
+   "datos_faltantes": [
+    "Cual es el precio al contado y que descuento hay respecto del credito directo",
+    "Numero de rol de una parcela concreta, para verificarlo en el SII",
+    "Factibilidad de agua: hay pozo construido con prueba de caudal, o derecho de aprovechamiento inscrito en la DGA",
+    "Factibilidad electrica: hay poste en el deslinde o hay que costear la extension",
+    "Superficie exacta de la parcela",
+    "Copia del plano de subdivision aprobado y del certificado del SAG",
+    "Nombre y RUT del vendedor, para el estudio de titulos",
+    "Estado del camino de acceso en invierno y si es publico o servidumbre"
+   ],
+   "justificacion_puntaje": "El aviso solo responde el precio; el resto hay que preguntarlo. El precio esta sobre el objetivo pero bajo el techo de $14.000.000. El agua es el criterio excluyente y el aviso no dice nada: sin esa respuesta no avanza. Esta un 11% sobre la mediana de Isla de Chiloe.",
+   "veredicto": "No cumple",
+   "puntaje": 1,
+   "comparacion_zona": "Mediana de Isla de Chiloe: $12.500.000 sobre 38 aviso(s) con precio.",
+   "primera_vez": "2026-12-19T16:42:33",
+   "visto_ultima_vez": "2026-12-19T16:42:33",
+   "veces_visto": 1
+  },
+  {
+   "ubicacion_comuna": "Ancud",
+   "zona": "Isla de Chiloe",
+   "superficie": "5.000 m2",
+   "precio_clp": 13990000,
+   "precio_texto": "$ 13.990.000",
+   "forma_pago": "dato faltante - pedir al vendedor",
+   "cumple_contado": null,
+   "estado_rol": "dato faltante - pedir al vendedor",
+   "agua": "dato faltante - pedir al vendedor",
+   "agua_ok": null,
+   "luz": "dato faltante - pedir al vendedor",
+   "luz_ok": null,
+   "fecha_publicacion": "2026-12-19",
+   "fuente": "Portalinmobiliario",
+   "url": "https://portalinmobiliario.com/MLC-4505428900-parcela-5000-m2-ancud-chiloe-_JM",
+   "titulo": "Parcela 5.000 M2 Ancud, Chiloé",
+   "id": "f3d8c32f10019069",
+   "_error": null,
+   "_motor": "reglas",
+   "prioridad": {
+    "indice": 25,
+    "cumple_tres": false,
+    "respondidos": 1,
+    "precio": {
+     "puntos": 20,
+     "nivel": "limite",
+     "explicacion": "$13.990.000 esta sobre el objetivo pero bajo el techo tolerable"
+    },
+    "rol": {
+     "puntos": 3,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: hay que pedirlo al vendedor"
+    },
+    "agua": {
+     "puntos": 2,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: es el criterio excluyente, hay que preguntarlo"
+    },
+    "localidad": {
+     "nivel": 3,
+     "explicacion": "Capital provincial, acceso directo por la ruta 5 y el canal de Chacao"
+    }
+   },
+   "riesgos": [],
+   "datos_faltantes": [
+    "Cual es el precio al contado y que descuento hay respecto del credito directo",
+    "Numero de rol de una parcela concreta, para verificarlo en el SII",
+    "Factibilidad de agua: hay pozo construido con prueba de caudal, o derecho de aprovechamiento inscrito en la DGA",
+    "Factibilidad electrica: hay poste en el deslinde o hay que costear la extension",
+    "Copia del plano de subdivision aprobado y del certificado del SAG",
+    "Nombre y RUT del vendedor, para el estudio de titulos",
+    "Estado del camino de acceso en invierno y si es publico o servidumbre"
+   ],
+   "justificacion_puntaje": "El aviso solo responde el precio; el resto hay que preguntarlo. El precio esta sobre el objetivo pero bajo el techo de $14.000.000. El agua es el criterio excluyente y el aviso no dice nada: sin esa respuesta no avanza. Esta un 11% sobre la mediana de Isla de Chiloe.",
+   "veredicto": "No cumple",
+   "puntaje": 1,
+   "comparacion_zona": "Mediana de Isla de Chiloe: $12.500.000 sobre 38 aviso(s) con precio.",
+   "primera_vez": "2026-12-19T16:42:33",
+   "visto_ultima_vez": "2026-12-19T16:42:33",
    "veces_visto": 1
   },
   {
@@ -3249,6 +3627,69 @@
   {
    "ubicacion_comuna": "Quemchi",
    "zona": "Isla de Chiloe",
+   "superficie": "dato faltante - pedir al vendedor",
+   "precio_clp": 16000000,
+   "precio_texto": "$ 16.000.000",
+   "forma_pago": "dato faltante - pedir al vendedor",
+   "cumple_contado": null,
+   "estado_rol": "dato faltante - pedir al vendedor",
+   "agua": "dato faltante - pedir al vendedor",
+   "agua_ok": null,
+   "luz": "dato faltante - pedir al vendedor",
+   "luz_ok": null,
+   "fecha_publicacion": "2026-12-19",
+   "fuente": "Portalinmobiliario",
+   "url": "https://portalinmobiliario.com/MLC-2389717645-parcelas-en-laguna-quemchi-chiloe-_JM",
+   "titulo": "Parcelas En Laguna Quemchi, Chiloé.",
+   "id": "2d585bd40139045c",
+   "_error": null,
+   "_motor": "reglas",
+   "prioridad": {
+    "indice": 5,
+    "cumple_tres": false,
+    "respondidos": 0,
+    "precio": {
+     "puntos": 0,
+     "nivel": "caro",
+     "explicacion": "$16.000.000 supera el techo de $14.000.000"
+    },
+    "rol": {
+     "puntos": 3,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: hay que pedirlo al vendedor"
+    },
+    "agua": {
+     "puntos": 2,
+     "nivel": "falta",
+     "explicacion": "Dato faltante: es el criterio excluyente, hay que preguntarlo"
+    },
+    "localidad": {
+     "nivel": 1,
+     "explicacion": "Costa oriental, mas aislada y con menos servicios"
+    }
+   },
+   "riesgos": [],
+   "datos_faltantes": [
+    "Cual es el precio al contado y que descuento hay respecto del credito directo",
+    "Numero de rol de una parcela concreta, para verificarlo en el SII",
+    "Factibilidad de agua: hay pozo construido con prueba de caudal, o derecho de aprovechamiento inscrito en la DGA",
+    "Factibilidad electrica: hay poste en el deslinde o hay que costear la extension",
+    "Superficie exacta de la parcela",
+    "Copia del plano de subdivision aprobado y del certificado del SAG",
+    "Nombre y RUT del vendedor, para el estudio de titulos",
+    "Estado del camino de acceso en invierno y si es publico o servidumbre"
+   ],
+   "justificacion_puntaje": "El aviso no responde ninguno de los tres criterios: no hay nada que evaluar todavia. El precio supera el techo del proyecto. El agua es el criterio excluyente y el aviso no dice nada: sin esa respuesta no avanza. Esta un 28% sobre la mediana de Isla de Chiloe.",
+   "veredicto": "No cumple",
+   "puntaje": 1,
+   "comparacion_zona": "Mediana de Isla de Chiloe: $12.500.000 sobre 38 aviso(s) con precio.",
+   "primera_vez": "2026-12-19T16:42:33",
+   "visto_ultima_vez": "2026-12-19T16:42:33",
+   "veces_visto": 1
+  },
+  {
+   "ubicacion_comuna": "Quemchi",
+   "zona": "Isla de Chiloe",
    "superficie": "20 hectareas",
    "precio_clp": 16000000,
    "precio_texto": "$ 16.000.000",
@@ -4329,6 +4770,21 @@
   }
  ],
  "corridas": [
+  {
+   "fecha": "2026-12-19T16:40:50",
+   "revisados": 60,
+   "nuevos": 7,
+   "evaluados": 7,
+   "fuentes": 3,
+   "pendientes": 0,
+   "errores": [
+    "Ninguna busqueda de Portalinmobiliario devolvio resultados. Si en el log aparece 'pagina sin titulo', el sitio esta bloqueando al robot y no hay nada que arreglar en los slugs: hay que esperar o cambiar de fuente. Los avisos que llegan por correo no dependen de esto y siguen entrando.",
+    "No se encontro ningun correo dirigido a quinonesnacho27+parcelas@gmail.com en los ultimos 3 dias. Se revisaron estos buzones: [Gmail]/Todos, Parcelas, INBOX."
+   ],
+   "uf_valor": 41582.1,
+   "uf_estimada": false,
+   "duracion_s": 103.1
+  },
   {
    "fecha": "2026-12-18T17:29:20",
    "revisados": 0,
@@ -5686,21 +6142,7 @@
    "uf_valor": 40975.41,
    "uf_estimada": false,
    "duracion_s": 43.5
-  },
-  {
-   "fecha": "2026-09-19T15:34:26",
-   "revisados": 403,
-   "nuevos": 0,
-   "evaluados": 0,
-   "fuentes": 3,
-   "pendientes": 0,
-   "errores": [
-    "No se encontro ningun correo dirigido a quinonesnacho27+parcelas@gmail.com en los ultimos 3 dias. Se revisaron estos buzones: [Gmail]/Todos, Parcelas, INBOX."
-   ],
-   "uf_valor": 40967.24,
-   "uf_estimada": false,
-   "duracion_s": 39.4
   }
  ],
- "actualizado": "2026-12-18T17:30:17"
+ "actualizado": "2026-12-19T16:42:33"
 }
