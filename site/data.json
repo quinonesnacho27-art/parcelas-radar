@@ -4837,6 +4837,22 @@
  ],
  "corridas": [
   {
+   "fecha": "2026-12-25T18:28:20",
+   "revisados": 0,
+   "nuevos": 0,
+   "evaluados": 0,
+   "fuentes": 3,
+   "pendientes": 0,
+   "errores": [
+    "No se pudo consultar el valor real de la UF (mindicador.cl).",
+    "Ninguna busqueda de Portalinmobiliario devolvio resultados. Si en el log aparece 'pagina sin titulo', el sitio esta bloqueando al robot y no hay nada que arreglar en los slugs: hay que esperar o cambiar de fuente. Los avisos que llegan por correo no dependen de esto y siguen entrando.",
+    "No se encontro ningun correo dirigido a quinonesnacho27+parcelas@gmail.com en los ultimos 3 dias. Se revisaron estos buzones: [Gmail]/Todos, Parcelas, INBOX."
+   ],
+   "uf_valor": 40500.0,
+   "uf_estimada": true,
+   "duracion_s": 56.4
+  },
+  {
    "fecha": "2026-12-24T18:26:07",
    "revisados": 0,
    "nuevos": 0,
@@ -6201,21 +6217,7 @@
    "uf_valor": 41024.46,
    "uf_estimada": false,
    "duracion_s": 40.1
-  },
-  {
-   "fecha": "2026-09-25T16:48:45",
-   "revisados": 401,
-   "nuevos": 0,
-   "evaluados": 0,
-   "fuentes": 3,
-   "pendientes": 0,
-   "errores": [
-    "No se encontro ningun correo dirigido a quinonesnacho27+parcelas@gmail.com en los ultimos 3 dias. Se revisaron estos buzones: [Gmail]/Todos, Parcelas, INBOX."
-   ],
-   "uf_valor": 41016.28,
-   "uf_estimada": false,
-   "duracion_s": 39.1
   }
  ],
- "actualizado": "2026-12-24T18:26:39"
+ "actualizado": "2026-12-25T18:29:17"
 }
